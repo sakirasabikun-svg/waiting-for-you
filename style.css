@@ -1,0 +1,2364 @@
+/* =======================================
+   Waiting For You ❤️
+   Developed with Love by Kotha Moni
+======================================= */
+
+/* Google Font Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+:root{
+
+    --bg:#06070d;
+
+    --primary:#ff4f81;
+
+    --secondary:#ffd6e5;
+
+    --gold:#ffd700;
+
+    --white:#ffffff;
+
+    --glass:rgba(255,255,255,.08);
+
+    --border:rgba(255,255,255,.12);
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:var(--bg);
+
+    color:var(--white);
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+    overflow-y:auto;
+
+}
+
+/* ==========================
+      Animated Background
+========================== */
+
+.background{
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:-100;
+
+    background:
+    radial-gradient(circle at top,
+    #202752 0%,
+    #0a0d18 40%,
+    #06070d 100%);
+
+}
+
+/* ==========================
+         Moon
+========================== */
+
+.moon{
+
+    position:absolute;
+
+    top:70px;
+
+    right:120px;
+
+    width:150px;
+
+    height:150px;
+
+    border-radius:50%;
+
+    background:white;
+
+    box-shadow:
+    0 0 35px white,
+    0 0 70px rgba(255,255,255,.7),
+    0 0 130px rgba(255,255,255,.35);
+
+    animation:moonGlow 5s ease-in-out infinite;
+
+}
+
+@keyframes moonGlow{
+
+0%,100%{
+
+transform:scale(1);
+
+}
+
+50%{
+
+transform:scale(1.05);
+
+}
+
+}
+
+/* ==========================
+         Stars
+========================== */
+
+.stars{
+
+    position:absolute;
+
+    inset:0;
+
+    background-image:
+
+    radial-gradient(white 1px,transparent 1px);
+
+    background-size:45px 45px;
+
+    opacity:.45;
+
+    animation:twinkle 5s infinite;
+
+}
+
+@keyframes twinkle{
+
+0%,100%{
+
+opacity:.35;
+
+}
+
+50%{
+
+opacity:.9;
+
+}
+
+}
+
+/* ==========================
+       Dark Overlay
+========================== */
+
+.overlay{
+
+position:absolute;
+
+inset:0;
+
+background:linear-gradient(
+
+to bottom,
+
+rgba(0,0,0,.15),
+
+rgba(0,0,0,.55)
+
+);
+
+}
+
+/* =======================================
+            Landing Page
+======================================= */
+
+.landing-page{
+
+    width:100%;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:20px;
+
+}
+
+/* =======================================
+            Glass Card
+======================================= */
+
+.glass-card{
+
+    width:90%;
+    max-width:850px;
+
+    padding:60px 45px;
+
+    text-align:center;
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    border-radius:30px;
+
+    backdrop-filter:blur(18px);
+
+    box-shadow:
+    0 20px 60px rgba(0,0,0,.45),
+    0 0 35px rgba(255,79,129,.18);
+
+    animation:fadeUp 2s ease;
+
+}
+
+/* =======================================
+            Small Title
+======================================= */
+
+.small-title{
+
+    color:#ffd700;
+
+    letter-spacing:3px;
+
+    text-transform:uppercase;
+
+    font-size:13px;
+
+    display:block;
+
+    margin-bottom:18px;
+
+}
+
+/* =======================================
+            Main Heading
+======================================= */
+
+.glass-card h1{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:88px;
+
+    color:white;
+
+    margin-bottom:18px;
+
+    text-shadow:
+    0 0 12px #ff4f81,
+    0 0 28px #ff4f81,
+    0 0 55px rgba(255,79,129,.5);
+
+}
+
+/* =======================================
+            Quote
+======================================= */
+
+.quote{
+
+    font-family:'Playfair Display',serif;
+
+    font-size:22px;
+
+    color:#ffe4ee;
+
+    line-height:1.8;
+
+    margin-bottom:40px;
+
+}
+
+/* =======================================
+          Typing Box
+======================================= */
+
+.typing-box{
+
+    width:100%;
+
+    max-width:650px;
+
+    margin:auto;
+
+    min-height:70px;
+
+    padding:20px;
+
+    border-radius:18px;
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    color:#ffd6e5;
+
+    font-size:20px;
+
+    line-height:1.8;
+
+}
+
+/* =======================================
+            Fade Up
+======================================= */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+        transform:translateY(45px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+/* =======================================
+            Continue Button
+======================================= */
+
+#continueBtn{
+
+    margin-top:45px;
+
+    padding:16px 45px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:linear-gradient(135deg,#ff4f81,#ff7fa8);
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+    box-shadow:
+    0 0 20px rgba(255,79,129,.45);
+
+}
+
+#continueBtn:hover{
+
+    transform:translateY(-5px) scale(1.05);
+
+    box-shadow:
+    0 0 35px rgba(255,79,129,.75);
+
+}
+
+/* =======================================
+            Click Hint
+======================================= */
+
+.click-hint{
+
+    margin-top:28px;
+
+    color:#ffd700;
+
+    font-size:15px;
+
+    letter-spacing:1px;
+
+    animation:blink 1.8s infinite;
+
+}
+
+@keyframes blink{
+
+    0%,100%{
+
+        opacity:1;
+
+    }
+
+    50%{
+
+        opacity:.25;
+
+    }
+
+}
+
+/* =======================================
+            Music Button
+======================================= */
+
+#musicBtn{
+
+    position:fixed;
+
+    top:25px;
+
+    right:25px;
+
+    padding:12px 24px;
+
+    border-radius:40px;
+
+    border:1px solid rgba(255,255,255,.12);
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(14px);
+
+    color:white;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+    z-index:1000;
+
+}
+
+#musicBtn:hover{
+
+    background:#ff4f81;
+
+    transform:scale(1.08);
+
+    box-shadow:
+    0 0 25px rgba(255,79,129,.7);
+
+}
+
+/* =======================================
+          Floating Animation
+======================================= */
+
+.glass-card{
+
+    animation:
+    fadeUp 2s ease,
+    floating 5s ease-in-out infinite;
+
+}
+
+@keyframes floating{
+
+    0%,100%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-10px);
+
+    }
+
+}
+
+/* =======================================
+            Responsive
+======================================= */
+
+@media(max-width:900px){
+
+.glass-card{
+
+padding:40px 25px;
+
+}
+
+.glass-card h1{
+
+font-size:60px;
+
+}
+
+.quote{
+
+font-size:18px;
+
+}
+
+.typing-box{
+
+font-size:17px;
+
+}
+
+}
+
+@media(max-width:600px){
+
+.glass-card{
+
+padding:30px 20px;
+
+border-radius:22px;
+
+}
+
+.glass-card h1{
+
+font-size:44px;
+
+}
+
+.small-title{
+
+font-size:11px;
+
+}
+
+.quote{
+
+font-size:16px;
+
+}
+
+.typing-box{
+
+font-size:15px;
+
+padding:15px;
+
+}
+
+#continueBtn{
+
+width:100%;
+
+font-size:16px;
+
+}
+
+#musicBtn{
+
+padding:10px 18px;
+
+font-size:13px;
+
+}
+
+}
+
+/* =======================================
+            Shooting Stars
+======================================= */
+
+.shooting-stars{
+
+    position:absolute;
+
+    inset:0;
+
+    overflow:hidden;
+
+}
+
+.shooting-stars::before,
+.shooting-stars::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:180px;
+
+    height:2px;
+
+    background:linear-gradient(to right,
+    rgba(255,255,255,0),
+    rgba(255,255,255,.9));
+
+    border-radius:10px;
+
+    animation:shoot 7s linear infinite;
+
+}
+
+.shooting-stars::before{
+
+    top:15%;
+    left:-220px;
+
+}
+
+.shooting-stars::after{
+
+    top:35%;
+    left:-300px;
+
+    animation-delay:3s;
+
+}
+
+@keyframes shoot{
+
+    0%{
+
+        transform:translate(0,0) rotate(-25deg);
+
+        opacity:0;
+
+    }
+
+    10%{
+
+        opacity:1;
+
+    }
+
+    100%{
+
+        transform:translate(1700px,650px) rotate(-25deg);
+
+        opacity:0;
+
+    }
+
+}
+
+/* =======================================
+          Rose Container
+======================================= */
+
+#rose-container{
+
+    position:absolute;
+
+    inset:0;
+
+    overflow:hidden;
+
+    pointer-events:none;
+
+}
+
+/* =======================================
+          Heart Container
+======================================= */
+
+#heart-container{
+
+    position:absolute;
+
+    inset:0;
+
+    overflow:hidden;
+
+    pointer-events:none;
+
+}
+
+/* =======================================
+        Beautiful Scrollbar
+======================================= */
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#ff4f81;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#06070d;
+
+}
+
+/* =======================================
+          Selection Color
+======================================= */
+
+::selection{
+
+    background:#ff4f81;
+
+    color:white;
+
+}
+
+/* =======================================
+            LETTER PAGE
+======================================= */
+.letter-page{
+
+    background:#06070d;
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+    overflow-y:auto;
+
+}
+
+/* =======================================
+          Letter Section
+======================================= */
+.letter-section{
+
+    width:100%;
+
+    min-height:100vh;
+
+    display:flex;
+letter-card{
+
+    width:90%;
+
+    max-width:850px;
+
+    background:rgba(255,248,240,.96);
+
+    color:#3d2d2d;
+
+    padding:60px;
+
+    border-radius:25px;
+
+    box-shadow:
+
+    0 20px 60px rgba(0,0,0,.45),
+
+    0 0 30px rgba(255,79,129,.25);
+
+    position:relative;
+
+    animation:letterFade 1.5s ease;
+
+}
+    justify-content:center;
+
+    align-items:flex-start;
+
+    padding:80px 20px;
+
+}
+
+/* =======================================
+            Letter Card
+======================================= */
+
+.letter-card{
+
+    width:90%;
+
+    max-width:850px;
+
+    background:rgba(255,248,240,.96);
+
+    color:#3d2d2d;
+
+    padding:60px;
+
+    border-radius:25px;
+
+    margin:50px 0;
+
+    z-index:2;
+
+    box-shadow:
+    0 20px 60px rgba(0,0,0,.45),
+    0 0 30px rgba(255,79,129,.25);
+
+    position:relative;
+
+}
+/* =======================================
+            Letter Top
+======================================= */
+
+.letter-top{
+
+    display:block;
+
+    text-align:center;
+
+    color:#c96a88;
+
+    font-size:15px;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+    margin-bottom:20px;
+
+}
+
+/* =======================================
+            Heading
+======================================= */
+
+.letter-card h1{
+
+    font-family:'Great Vibes',cursive;
+
+    text-align:center;
+
+    font-size:70px;
+
+    color:#b03d67;
+
+    margin-bottom:35px;
+
+}
+
+/* =======================================
+            Letter Text
+======================================= */
+
+.letter-text{
+
+    font-family:'Playfair Display',serif;
+
+    font-size:20px;
+
+    line-height:2.1;
+
+    text-align:center;
+
+    color:#4d3a3a;
+
+}
+
+/* =======================================
+            Letter Signature
+======================================= */
+
+.signature{
+
+    margin-top:45px;
+
+    text-align:right;
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:48px;
+
+    color:#b03d67;
+
+}
+
+/* =======================================
+            Next Button
+======================================= */
+
+.next-btn{
+
+    display:inline-block;
+
+    margin-top:45px;
+
+    padding:16px 40px;
+
+    background:linear-gradient(135deg,#ff4f81,#ff84ad);
+
+    color:#fff;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    border-radius:50px;
+
+    transition:.4s;
+
+    box-shadow:0 10px 30px rgba(255,79,129,.35);
+
+}
+
+.next-btn:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 15px 40px rgba(255,79,129,.55);
+
+}
+
+/* =======================================
+         Paper Decoration
+======================================= */
+
+.letter-card::before{
+
+    content:"❤";
+
+    position:absolute;
+
+    top:25px;
+
+    right:30px;
+
+    font-size:28px;
+
+    opacity:.15;
+
+}
+
+.letter-card::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:12px;
+
+    border:2px dashed rgba(176,61,103,.18);
+
+    border-radius:18px;
+
+    pointer-events:none;
+
+}
+
+/* =======================================
+         Responsive Letter
+======================================= */
+
+@media(max-width:768px){
+
+    .letter-card{
+
+        padding:35px 22px;
+
+    }
+
+    .letter-card h1{
+
+        font-size:48px;
+
+    }
+
+    .letter-text{
+
+        font-size:17px;
+
+        line-height:1.9;
+
+    }
+
+    .signature{
+
+        font-size:36px;
+
+        text-align:center;
+
+    }
+
+    .next-btn{
+
+        width:100%;
+
+        text-align:center;
+
+    }
+
+}
+
+@keyframes letterFade{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* =======================================
+            STORY PAGE
+======================================= */
+
+.story-page{
+
+    background:#06070d;
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+}
+
+/* =======================================
+          Story Section
+======================================= */
+
+.story-section{
+
+    width:100%;
+
+    max-width:1100px;
+
+    margin:auto;
+
+    padding:100px 20px;
+
+}
+
+/* =======================================
+          Story Title
+======================================= */
+
+.story-title{
+
+    text-align:center;
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:80px;
+
+    color:#ffffff;
+
+    text-shadow:
+    0 0 15px #ff4f81,
+    0 0 30px rgba(255,79,129,.5);
+
+}
+
+/* =======================================
+        Story Subtitle
+======================================= */
+
+.story-subtitle{
+
+    text-align:center;
+
+    color:#ffd6e5;
+
+    font-size:20px;
+
+    margin-top:20px;
+
+    line-height:1.8;
+
+    margin-bottom:70px;
+
+}
+
+/* =======================================
+          Timeline
+======================================= */
+
+.timeline{
+
+    position:relative;
+
+    width:100%;
+
+    margin:auto;
+
+}
+
+/* Vertical Line */
+
+.timeline::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:50%;
+
+    top:0;
+
+    width:4px;
+
+    height:100%;
+
+    background:linear-gradient(
+
+    #ff4f81,
+
+    #ffd6e5
+
+    );
+
+    transform:translateX(-50%);
+
+    border-radius:10px;
+
+}
+
+/* =======================================
+            Story Cards
+======================================= */
+
+.story-card{
+
+    position:relative;
+
+    width:45%;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    border-radius:25px;
+
+    padding:30px;
+
+    margin:50px 0;
+
+    box-shadow:
+    0 15px 40px rgba(0,0,0,.35),
+    0 0 20px rgba(255,79,129,.15);
+
+    transition:.4s ease;
+
+}
+
+/* Left Cards */
+
+.story-card:nth-child(odd){
+
+    margin-right:auto;
+
+}
+
+/* Right Cards */
+
+.story-card:nth-child(even){
+
+    margin-left:auto;
+
+}
+
+/* Hover Effect */
+
+.story-card:hover{
+
+    transform:translateY(-8px) scale(1.02);
+
+    box-shadow:
+    0 20px 50px rgba(255,79,129,.35);
+
+}
+
+/* =======================================
+            Timeline Dot
+======================================= */
+
+.story-card::before{
+
+    content:"❤";
+
+    position:absolute;
+
+    top:45px;
+
+    width:26px;
+
+    height:26px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:14px;
+
+    color:white;
+
+    background:#ff4f81;
+
+    border-radius:50%;
+
+    box-shadow:0 0 15px rgba(255,79,129,.8);
+
+}
+
+/* Left Card Dot */
+
+.story-card:nth-child(odd)::before{
+
+    right:-58px;
+
+}
+
+/* Right Card Dot */
+
+.story-card:nth-child(even)::before{
+
+    left:-58px;
+
+}
+
+/* =======================================
+            Date
+======================================= */
+
+.story-date{
+
+    display:inline-block;
+
+    color:#ffd700;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    margin-bottom:15px;
+
+}
+
+/* =======================================
+            Card Title
+======================================= */
+
+.story-card h2{
+
+    color:#ffffff;
+
+    margin-bottom:15px;
+
+    font-size:30px;
+
+    font-family:'Playfair Display',serif;
+
+}
+
+/* =======================================
+            Card Text
+======================================= */
+
+.story-card p{
+
+    color:#f4dfe8;
+
+    line-height:1.9;
+
+    font-size:17px;
+
+}
+
+/* =======================================
+        Story Card Animation
+======================================= */
+
+.story-card{
+
+    animation:storyFade 1.2s ease both;
+
+}
+
+.story-card:nth-child(1){
+
+    animation-delay:.2s;
+
+}
+
+.story-card:nth-child(2){
+
+    animation-delay:.4s;
+
+}
+
+.story-card:nth-child(3){
+
+    animation-delay:.6s;
+
+}
+
+.story-card:nth-child(4){
+
+    animation-delay:.8s;
+
+}
+
+.story-card:nth-child(5){
+
+    animation-delay:1s;
+
+}
+
+@keyframes storyFade{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(50px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* =======================================
+        Next Button Center
+======================================= */
+
+.story-section .next-btn{
+
+    display:block;
+
+    width:fit-content;
+
+    margin:80px auto 0;
+
+}
+
+/* =======================================
+        Story Card Glow
+======================================= */
+
+.story-card:hover{
+
+    border-color:rgba(255,79,129,.5);
+
+}
+
+/* =======================================
+        Responsive Timeline
+======================================= */
+
+@media (max-width:900px){
+
+.timeline::before{
+
+    left:20px;
+
+}
+
+.story-card{
+
+    width:calc(100% - 60px);
+
+    margin-left:60px !important;
+
+    margin-right:0 !important;
+
+}
+
+.story-card::before{
+
+    left:-52px !important;
+
+    right:auto;
+
+}
+
+.story-title{
+
+    font-size:60px;
+
+}
+
+.story-subtitle{
+
+    font-size:18px;
+
+}
+
+}
+
+@media (max-width:600px){
+
+.story-title{
+
+    font-size:42px;
+
+}
+
+.story-subtitle{
+
+    font-size:16px;
+
+    margin-bottom:45px;
+
+}
+
+.story-card{
+
+    padding:22px;
+
+}
+
+.story-card h2{
+
+    font-size:24px;
+
+}
+
+.story-card p{
+
+    font-size:15px;
+
+    line-height:1.8;
+
+}
+
+.story-date{
+
+    font-size:13px;
+
+}
+
+}
+
+/* =======================================
+            WAITING PAGE
+======================================= */
+
+.waiting-page{
+
+    background:#06070d;
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+}
+
+/* =======================================
+        Waiting Section
+======================================= */
+
+.waiting-section{
+
+    max-width:1000px;
+
+    margin:auto;
+
+    padding:100px 20px;
+
+    text-align:center;
+
+}
+
+/* =======================================
+            Title
+======================================= */
+
+.waiting-title{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:85px;
+
+    color:white;
+
+    text-shadow:
+    0 0 15px #ff4f81,
+    0 0 35px rgba(255,79,129,.45);
+
+}
+
+/* =======================================
+            Subtitle
+======================================= */
+
+.waiting-subtitle{
+
+    margin-top:20px;
+
+    color:#ffd6e5;
+
+    font-size:22px;
+
+    line-height:2;
+
+}
+
+/* =======================================
+        Distance Card
+======================================= */
+
+.distance-card{
+
+    margin:70px auto;
+
+    width:100%;
+
+    max-width:850px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:35px;
+
+    border-radius:25px;
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    backdrop-filter:blur(15px);
+
+}
+
+/* Country */
+
+.country{
+
+    color:white;
+
+    font-size:26px;
+
+    font-weight:600;
+
+    line-height:1.8;
+
+}
+/* =======================================
+        Airplane Animation
+======================================= */
+
+.airplane{
+
+    font-size:55px;
+
+    animation:flyPlane 3s ease-in-out infinite;
+
+}
+
+@keyframes flyPlane{
+
+    0%{
+
+        transform:translateX(-15px);
+
+    }
+
+    50%{
+
+        transform:translateX(15px);
+
+    }
+
+    100%{
+
+        transform:translateX(-15px);
+
+    }
+
+}
+
+/* =======================================
+        Waiting Message
+======================================= */
+
+.waiting-message{
+
+    max-width:800px;
+
+    margin:50px auto;
+
+    padding:40px;
+
+    border-radius:25px;
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.10);
+
+    backdrop-filter:blur(15px);
+
+}
+
+.waiting-message p{
+
+    color:#f8e7ee;
+
+    font-size:20px;
+
+    line-height:2;
+
+}
+
+/* =======================================
+            Dua Box
+======================================= */
+
+.dua-box{
+
+    margin-top:50px;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    background:rgba(255,255,255,.06);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    color:#ffd700;
+
+    font-size:20px;
+
+    line-height:2;
+
+}
+/* =======================================
+        Responsive
+======================================= */
+
+@media(max-width:768px){
+
+.waiting-title{
+
+font-size:55px;
+
+}
+
+.waiting-subtitle{
+
+font-size:18px;
+
+}
+
+.distance-card{
+
+flex-direction:column;
+
+gap:25px;
+
+}
+
+.country{
+
+font-size:22px;
+
+}
+
+.airplane{
+
+transform:rotate(90deg);
+
+}
+
+.waiting-message{
+
+padding:25px;
+
+}
+
+.waiting-message p{
+
+font-size:17px;
+
+}
+
+.dua-box{
+
+font-size:17px;
+
+}
+
+}
+
+/* =======================================
+            FORGIVE PAGE
+======================================= */
+
+.forgive-page{
+
+    background:#06070d;
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+}
+
+/* =======================================
+        Forgive Section
+======================================= */
+
+.forgive-section{
+
+    max-width:900px;
+
+    margin:auto;
+
+    padding:100px 20px;
+
+    text-align:center;
+
+}
+
+/* =======================================
+            Chapter
+======================================= */
+
+.chapter{
+
+    display:inline-block;
+
+    padding:8px 18px;
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,.08);
+
+    color:#ffd700;
+
+    letter-spacing:2px;
+
+    font-size:13px;
+
+    margin-bottom:30px;
+
+}
+
+/* =======================================
+        Main Title
+======================================= */
+
+.forgive-title{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:82px;
+
+    color:#ffffff;
+
+    text-shadow:
+
+    0 0 15px #ff4f81,
+
+    0 0 35px rgba(255,79,129,.45);
+
+    margin-bottom:40px;
+
+}
+/* =======================================
+            Forgive Card
+======================================= */
+
+.forgive-card{
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    backdrop-filter:blur(16px);
+
+    border-radius:25px;
+
+    padding:45px;
+
+    box-shadow:
+
+    0 20px 60px rgba(0,0,0,.40),
+
+    0 0 25px rgba(255,79,129,.15);
+
+}
+
+.forgive-card p{
+
+    color:#f7e5eb;
+
+    font-size:20px;
+
+    line-height:2;
+
+    font-family:'Playfair Display',serif;
+
+}
+
+/* =======================================
+        Promise Line
+======================================= */
+
+.promise-line{
+
+    margin-top:45px;
+
+    color:#ffd6e5;
+
+    font-size:24px;
+
+    font-style:italic;
+
+}
+
+/* =======================================
+        Animation
+======================================= */
+
+.forgive-card{
+
+    animation:forgiveFade 1.5s ease;
+
+}
+
+@keyframes forgiveFade{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* =======================================
+        Responsive
+======================================= */
+
+@media(max-width:768px){
+
+.forgive-title{
+
+font-size:55px;
+
+}
+
+.forgive-card{
+
+padding:30px 22px;
+
+}
+
+.forgive-card p{
+
+font-size:17px;
+
+line-height:1.9;
+
+}
+
+.promise-line{
+
+font-size:18px;
+
+}
+
+}
+
+/* =======================================
+            PROMISE PAGE
+======================================= */
+
+.promise-page{
+
+    background:#06070d;
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+}
+
+/* =======================================
+        Promise Section
+======================================= */
+
+.promise-section{
+
+    max-width:1100px;
+
+    margin:auto;
+
+    padding:100px 20px;
+
+    text-align:center;
+
+}
+
+/* =======================================
+            Title
+======================================= */
+
+.promise-title{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:85px;
+
+    color:#ffffff;
+
+    text-shadow:
+    0 0 15px #ff4f81,
+    0 0 35px rgba(255,79,129,.45);
+
+    margin-bottom:20px;
+
+}
+
+/* =======================================
+        Subtitle
+======================================= */
+
+.promise-subtitle{
+
+    color:#ffd6e5;
+
+    font-size:20px;
+
+    line-height:2;
+
+    margin-bottom:60px;
+
+}
+
+/* =======================================
+        Chapter Tag
+======================================= */
+
+.chapter{
+
+    display:inline-block;
+
+    padding:8px 18px;
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,.08);
+
+    color:#ffd700;
+
+    letter-spacing:2px;
+
+    font-size:13px;
+
+    margin-bottom:30px;
+
+}
+
+/* =======================================
+        Promise Container
+======================================= */
+
+.promise-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+
+}
+
+/* =======================================
+        Promise Card
+======================================= */
+
+.promise-card{
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    backdrop-filter:blur(18px);
+
+    border-radius:25px;
+
+    padding:25px;
+
+    text-align:left;
+
+    transition:.4s ease;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.35);
+
+}
+
+/* Hover */
+
+.promise-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 20px 55px rgba(255,79,129,.25);
+
+    border-color:rgba(255,79,129,.4);
+
+}
+
+/* Title */
+
+.promise-card h2{
+
+    color:#ffffff;
+
+    font-size:20px;
+
+    margin-bottom:12px;
+
+}
+
+/* Text */
+
+.promise-card p{
+
+    color:#f5dce5;
+
+    font-size:16px;
+
+    line-height:1.8;
+
+}
+
+/* =======================================
+        Special Promise #22
+======================================= */
+
+.special-card{
+
+    grid-column:span 3;
+
+    text-align:center;
+
+    background:linear-gradient(135deg,rgba(255,79,129,.25),rgba(255,255,255,.05));
+
+    border:1px solid rgba(255,79,129,.4);
+
+    animation:heartbeat 2s infinite;
+
+}
+
+.special-card h2{
+
+    font-size:28px;
+
+}
+
+.special-card p{
+
+    font-size:20px;
+
+    line-height:2;
+
+    color:#fff;
+
+}
+
+/* Heartbeat Animation */
+
+@keyframes heartbeat{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.03);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+/* =======================================
+        Responsive
+======================================= */
+
+@media(max-width:900px){
+
+.promise-container{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.special-card{
+
+    grid-column:span 2;
+
+}
+
+}
+
+@media(max-width:600px){
+
+.promise-container{
+
+    grid-template-columns:1fr;
+
+}
+
+.special-card{
+
+    grid-column:span 1;
+
+}
+
+.promise-title{
+
+    font-size:55px;
+
+}
+
+.promise-subtitle{
+
+    font-size:17px;
+
+}
+
+.promise-card{
+
+    padding:20px;
+
+}
+
+}
+
+.gallery-page{
+
+    background:#06070d;
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+}
+
+.gallery-section{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    padding:100px 20px;
+
+    text-align:center;
+
+}
+
+.gallery-title{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:85px;
+
+    color:white;
+
+    text-shadow:
+    0 0 15px #ff4f81,
+    0 0 35px rgba(255,79,129,.45);
+
+    margin-top:20px;
+
+}
+
+.gallery-subtitle{
+
+    color:#ffd6e5;
+
+    font-size:20px;
+
+    margin-top:15px;
+
+    margin-bottom:60px;
+
+}
+
+.gallery-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:30px;
+
+    margin-top:40px;
+
+}
+
+.gallery-item{
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+    transition:.4s;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.35);
+
+}
+
+.gallery-item:hover{
+
+    transform:translateY(-10px) scale(1.02);
+
+    box-shadow:0 20px 50px rgba(255,79,129,.3);
+
+}
+
+.gallery-item img{
+
+    width:100%;
+
+    height:280px;
+
+    object-fit:cover;
+
+    transition:.4s;
+
+}
+
+.gallery-item:hover img{
+
+    transform:scale(1.05);
+
+}
+.gallery-item p{
+
+    padding:15px;
+
+    color:#f4dfe8;
+
+    font-size:16px;
+
+    font-weight:500;
+
+}
+.chapter{
+
+    display:inline-block;
+
+    padding:8px 18px;
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,.08);
+
+    color:#ffd700;
+
+    letter-spacing:2px;
+
+    font-size:13px;
+
+    margin-bottom:20px;
+
+}
+
+.gallery-item{
+
+    animation:galleryFade 1s ease both;
+
+}
+
+.gallery-item:nth-child(1){animation-delay:.2s;}
+.gallery-item:nth-child(2){animation-delay:.4s;}
+.gallery-item:nth-child(3){animation-delay:.6s;}
+.gallery-item:nth-child(4){animation-delay:.8s;}
+
+@keyframes galleryFade{
+
+    from{
+
+        opacity:0;
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+@media(max-width:768px){
+
+.gallery-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.gallery-title{
+
+    font-size:55px;
+
+}
+
+.gallery-item img{
+
+    height:220px;
+
+}
+
+.gallery-item p{
+
+    font-size:15px;
+
+}
+
+}

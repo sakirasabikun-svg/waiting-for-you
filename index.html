@@ -1,0 +1,387 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Waiting For You ❤️</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Premium Glassmorphism & Subtle Glow */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05) !important;
+            backdrop-filter: blur(15px) !important;
+            -webkit-backdrop-filter: blur(15px) !important;
+            border: 1px solid rgba(255, 255, 255, 0.15) !important;
+            box-shadow: 0 10px 40px 0 rgba(255, 79, 129, 0.2) !important;
+            border-radius: 24px;
+            transition: all 0.4s ease;
+        }
+
+        /* Continuous subtle pulse animation to the landing card */
+        .glass-card:hover {
+            box-shadow: 0 15px 50px 0 rgba(255, 79, 129, 0.35) !important;
+            border-color: rgba(255, 79, 129, 0.4) !important;
+        }
+
+        /* Beautiful Floating Link/Button Design */
+        #continueBtn {
+            text-decoration: none; 
+            display: inline-block; 
+            text-align: center;
+            padding: 14px 40px;
+            background: linear-gradient(135deg, #ff4f81, #ff739d);
+            color: white !important;
+            font-weight: 600;
+            border-radius: 50px;
+            box-shadow: 0 6px 20px rgba(255, 79, 129, 0.4);
+            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            border: none;
+            cursor: pointer;
+        }
+
+        #continueBtn:hover {
+            transform: translateY(-4px) scale(1.03);
+            box-shadow: 0 10px 25px rgba(255, 79, 129, 0.6);
+        }
+
+        /* FIXED MUSIC BUTTON SIZE AND POSITION */
+        #musicBtn {
+            position: fixed !important;
+            top: 20px !important;
+            left: 20px !important;
+            z-index: 1000 !important;
+            background: rgba(255, 255, 255, 0.15) !important;
+            border: 1px solid rgba(255, 255, 255, 0.25) !important;
+            backdrop-filter: blur(8px) !important;
+            -webkit-backdrop-filter: blur(8px) !important;
+            padding: 10px 20px !important;
+            border-radius: 30px !important;
+            color: white !important;
+            font-family: 'Poppins', sans-serif !important;
+            font-size: 14px !important;
+            font-weight: 500 !important;
+            width: auto !important;
+            height: auto !important;
+            max-width: 180px !important;
+            cursor: pointer !important;
+            transition: all 0.3s ease !important;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2) !important;
+        }
+        
+        #musicBtn:hover {
+            background: #ff4f81 !important;
+            border-color: #ff4f81 !important;
+            box-shadow: 0 4px 15px rgba(255, 79, 129, 0.4) !important;
+        }
+
+        /* Keyframes for new Magical Floating Elements */
+        @keyframes dynamicFloatUp {
+            0% {
+                transform: translateY(0) rotate(0deg) scale(0.7);
+                opacity: 0;
+            }
+            20% {
+                opacity: 0.8;
+            }
+            100% {
+                transform: translateY(-115vh) rotate(360deg) scale(1.4);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="background" id="magic-bg">
+        <div class="stars"></div>
+        <div class="shooting-stars"></div>
+        <div class="moon"></div>
+        <div class="overlay"></div>
+        <div id="rose-container"></div>
+        <div id="heart-container"></div>
+    </div>
+
+    <button id="musicBtn">🎵 Play Music</button>
+
+    <section class="landing-page">
+        <div class="glass-card">
+            <span class="small-title">A Story Written By Allah ❤️</span>
+            <h1>Waiting For You...</h1>
+            <p class="quote">
+                Distance never stopped us.
+                <br>
+                Love never left us.
+            </p>
+
+            <div class="typing-box">
+                <span id="typingText"></span>
+            </div>
+
+            <a href="letter.html" id="continueBtn">
+                Continue ❤️
+            </a>
+
+            <p class="click-hint">Click anywhere to begin our journey...</p>
+        </div>
+    </section>
+
+    <audio id="bgMusic" loop preload="auto">
+        <source src="assets/love.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const bgElement = document.getElementById("magic-bg") || document.body;
+            
+            function spawnMagic() {
+                const romanticItems = ["❤", "⭐", "🌸", "✨"];
+                const drop = document.createElement("div");
+                
+                drop.innerHTML = romanticItems[Math.floor(Math.random() * romanticItems.length)];
+                drop.style.position = "fixed";
+                drop.style.left = Math.random() * window.innerWidth + "px";
+                drop.style.bottom = "-40px";
+                drop.style.fontSize = (14 + Math.random() * 18) + "px";
+                drop.style.pointerEvents = "none";
+                drop.style.zIndex = "2";
+                
+                if (drop.innerHTML === "❤" || drop.innerHTML === "🌸") {
+                    drop.style.color = "#ff4f81";
+                } else {
+                    drop.style.color = "#fff275";
+                }
+                
+                drop.style.opacity = Math.random();
+                drop.style.animation = `dynamicFloatUp ${7 + Math.random() * 4}s linear forwards`;
+                
+                bgElement.appendChild(drop);
+                
+                setTimeout(() => {
+                    drop.remove();
+                }, 11000);
+            }
+            
+            setInterval(spawnMagic, 450);
+        });
+    </script>
+</body>
+
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Waiting For You ❤️</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Premium Glassmorphism & Subtle Glow */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05) !important;
+            backdrop-filter: blur(15px) !important;
+            -webkit-backdrop-filter: blur(15px) !important;
+            border: 1px solid rgba(255, 255, 255, 0.15) !important;
+            box-shadow: 0 10px 40px 0 rgba(255, 79, 129, 0.2) !important;
+            border-radius: 24px;
+            transition: all 0.4s ease;
+        }
+
+        /* Continuous subtle pulse animation to the landing card */
+        .glass-card:hover {
+            box-shadow: 0 15px 50px 0 rgba(255, 79, 129, 0.35) !important;
+            border-color: rgba(255, 79, 129, 0.4) !important;
+        }
+
+        /* Beautiful Floating Link/Button Design */
+        #continueBtn {
+            text-decoration: none; 
+            display: inline-block; 
+            text-align: center;
+            padding: 14px 40px;
+            background: linear-gradient(135deg, #ff4f81, #ff739d);
+            color: white !important;
+            font-weight: 600;
+            border-radius: 50px;
+            box-shadow: 0 6px 20px rgba(255, 79, 129, 0.4);
+            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            border: none;
+            cursor: pointer;
+        }
+
+        #continueBtn:hover {
+            transform: translateY(-4px) scale(1.03);
+            box-shadow: 0 10px 25px rgba(255, 79, 129, 0.6);
+        }
+
+        /* FIXED MUSIC BUTTON SIZE AND POSITION */
+        #musicBtn {
+            position: fixed !important;
+            top: 20px !important;
+            left: 20px !important;
+            z-index: 1000 !important;
+            background: rgba(255, 255, 255, 0.15) !important;
+            border: 1px solid rgba(255, 255, 255, 0.25) !important;
+            backdrop-filter: blur(8px) !important;
+            -webkit-backdrop-filter: blur(8px) !important;
+            padding: 10px 20px !important;
+            border-radius: 30px !important;
+            color: white !important;
+            font-family: 'Poppins', sans-serif !important;
+            font-size: 14px !important;
+            font-weight: 500 !important;
+            width: auto !important;
+            height: auto !important;
+            max-width: 180px !important;
+            cursor: pointer !important;
+            transition: all 0.3s ease !important;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2) !important;
+        }
+        
+        #musicBtn:hover {
+            background: #ff4f81 !important;
+            border-color: #ff4f81 !important;
+            box-shadow: 0 4px 15px rgba(255, 79, 129, 0.4) !important;
+        }
+
+        /* Keyframes for new Magical Floating Elements */
+        @keyframes dynamicFloatUp {
+            0% {
+                transform: translateY(0) rotate(0deg) scale(0.7);
+                opacity: 0;
+            }
+            20% {
+                opacity: 0.8;
+            }
+            100% {
+                transform: translateY(-115vh) rotate(360deg) scale(1.4);
+                opacity: 0;
+            }
+        }
+
+        /* Pointer change effect for background click clue */
+        .click-hint-wrapper {
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body class="click-hint-wrapper" id="pageBody">
+
+    <div class="background" id="magic-bg">
+        <div class="stars"></div>
+        <div class="shooting-stars"></div>
+        <div class="moon"></div>
+        <div class="overlay"></div>
+        <div id="rose-container"></div>
+        <div id="heart-container"></div>
+    </div>
+
+    <button id="musicBtn">🎵 Play Music</button>
+
+    <section class="landing-page">
+        <div class="glass-card" id="cardContainer">
+            <span class="small-title">A Story Written By Allah ❤️</span>
+            <h1>Waiting For You...</h1>
+            <p class="quote">
+                Distance never stopped us.
+                <br>
+                Love never left us.
+            </p>
+
+            <div class="typing-box">
+                <span id="typingText"></span>
+            </div>
+
+            <a href="letter.html" id="continueBtn">
+                Continue ❤️
+            </a>
+
+            <p class="click-hint" style="cursor: pointer; margin-top: 15px;">Click anywhere to begin our journey...</p>
+        </div>
+    </section>
+
+    <audio id="bgMusic" loop preload="auto">
+        <source src="assets/love.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const bgElement = document.getElementById("magic-bg") || document.body;
+            const pBody = document.getElementById("pageBody");
+            const cBtn = document.getElementById("continueBtn");
+            const audioTrack = document.getElementById("bgMusic");
+
+            // 👑 MAGIC REDIRECT LINK SYSTEM (Click anywhere trigger logic)
+            if (pBody) {
+                pBody.addEventListener("click", (e) => {
+                    // Check jhamela bypass: music button ba regular continue button chaple shorashori redirect hbe na
+                    if (e.target.id === "musicBtn" || e.target.id === "continueBtn") {
+                        return;
+                    }
+                    
+                    // Gaan background tracking e chalu thakle time record niye switch korbe
+                    if (audioTrack && !audioTrack.paused) {
+                        localStorage.setItem("musicTime", audioTrack.currentTime);
+                        localStorage.setItem("musicPlaying", "true");
+                    }
+                    
+                    // Automatic page change handle system
+                    window.location.href = "letter.html";
+                });
+            }
+            
+            function spawnMagic() {
+                const romanticItems = ["❤", "⭐", "🌸", "✨"];
+                const drop = document.createElement("div");
+                
+                drop.innerHTML = romanticItems[Math.floor(Math.random() * romanticItems.length)];
+                drop.style.position = "fixed";
+                drop.style.left = Math.random() * window.innerWidth + "px";
+                drop.style.bottom = "-40px";
+                drop.style.fontSize = (14 + Math.random() * 18) + "px";
+                drop.style.pointerEvents = "none";
+                drop.style.zIndex = "2";
+                
+                if (drop.innerHTML === "❤" || drop.innerHTML === "🌸") {
+                    drop.style.color = "#ff4f81";
+                } else {
+                    drop.style.color = "#fff275";
+                }
+                
+                drop.style.opacity = Math.random();
+                drop.style.animation = `dynamicFloatUp ${7 + Math.random() * 4}s linear forwards`;
+                
+                bgElement.appendChild(drop);
+                
+                setTimeout(() => {
+                    drop.remove();
+                }, 11000);
+            }
+            
+            setInterval(spawnMagic, 450);
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forgive Me, Jaan ❤️</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Floating Music Button Layout for consistent page views */
+        #musicBtn {
+            position: fixed !important;
+            top: 20px !important;
+            left: 20px !important;
+            z-index: 1000 !important;
+            background: rgba(255, 255, 255, 0.15) !important;
+            border: 1px solid rgba(255, 255, 255, 0.25) !important;
+            backdrop-filter: blur(8px) !important;
+            -webkit-backdrop-filter: blur(8px) !important;
+            padding: 10px 20px !important;
+            border-radius: 30px !important;
+            color: white !important;
+            font-family: 'Poppins', sans-serif !important;
+            font-size: 14px !important;
+            font-weight: 500 !important;
+            width: auto !important;
+            height: auto !important;
+            max-width: 180px !important;
+            cursor: pointer !important;
+            transition: all 0.3s ease !important;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2) !important;
+        }
+        
+        #musicBtn:hover {
+            background: #ff4f81 !important;
+            border-color: #ff4f81 !important;
+            box-shadow: 0 4px 15px rgba(255, 79, 129, 0.4) !important;
+        }
+    </style>
+</head>
+
+<body class="forgive-page">
+
+<div class="background">
+    <div class="stars"></div>
+    <div class="shooting-stars"></div>
+    <div class="moon"></div>
+    <div class="overlay"></div>
+</div>
+
+<!-- Cute Floating Music Controller -->
+<button id="musicBtn">🎵 Play Music</button>
+
+<section class="forgive-section">
+
+    <span class="chapter">
+        Chapter 5 of 8
+    </span>
+
+    <h1 class="forgive-title">
+        Forgive Me,
+        <br>
+        Jaan ❤️
+    </h1>
+
+    <div class="forgive-card">
+        <p>
+            I know...
+            <br><br>
+            Maybe you're still upset with me.
+            <br><br>
+            And maybe...
+            <br>
+            You have every reason to be.
+            <br><br>
+            I'm not writing this
+            <br>
+            because I want to prove that I was right.
+            <br><br>
+            I'm writing this
+            <br>
+            because you are far more important
+            <br>
+            than my ego.
+            <br><br>
+            If any of my words,
+            <br>
+            my actions,
+            <br>
+            or my silence
+            <br>
+            hurt your heart...
+            <br><br>
+            I am truly sorry,
+            <br>
+            Jaan.
+            <br><br>
+            Please don't remember me
+            <br>
+            only by my mistakes.
+            <br><br>
+            Remember the girl...
+            <br><br>
+            who still waits
+            <br>
+            every single day
+            <br>
+            just to see your smile again.
+            <br><br>
+            Because...
+            <br><br>
+            Loving you
+            <br>
+            is still
+            <br>
+            the most beautiful thing
+            <br>
+            in my life.
+        </p>
+    </div>
+
+    <div class="promise-line">
+        白 I will choose us... every single time.
+    </div>
+
+    <!-- Linked with id to keep localStorage context safe -->
+    <a href="promises.html" class="next-btn" id="continueBtn">
+        I Have A Promise ❤️
+    </a>
+
+</section>
+
+<!-- UNIFIED GLOBAL BACKGROUND AUDIO TRACK -->
+<audio id="bgMusic" loop preload="auto">
+    <source src="assets/love.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>

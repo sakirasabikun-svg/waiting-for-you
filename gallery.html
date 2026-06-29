@@ -1,0 +1,230 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Memories ❤️</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Floating Music Button Layout for consistent page views */
+        #musicBtn {
+            position: fixed !important;
+            top: 20px !important;
+            left: 20px !important;
+            z-index: 1000 !important;
+            background: rgba(255, 255, 255, 0.15) !important;
+            border: 1px solid rgba(255, 255, 255, 0.25) !important;
+            backdrop-filter: blur(8px) !important;
+            -webkit-backdrop-filter: blur(8px) !important;
+            padding: 10px 20px !important;
+            border-radius: 30px !important;
+            color: white !important;
+            font-family: 'Poppins', sans-serif !important;
+            font-size: 14px !important;
+            font-weight: 500 !important;
+            width: auto !important;
+            height: auto !important;
+            max-width: 180px !important;
+            cursor: pointer !important;
+            transition: all 0.3s ease !important;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2) !important;
+        }
+        
+        #musicBtn:hover {
+            background: #ff4f81 !important;
+            border-color: #ff4f81 !important;
+            box-shadow: 0 4px 15px rgba(255, 79, 129, 0.4) !important;
+        }
+    </style>
+</head>
+
+<body class="gallery-page">
+
+<div class="background">
+    <div class="stars"></div>
+    <div class="shooting-stars"></div>
+    <div class="moon"></div>
+    <div class="overlay"></div>
+</div>
+
+<button id="musicBtn">🎵 Play Music</button>
+
+<section class="gallery-section">
+
+    <span class="chapter">Chapter 7 of 8</span>
+
+    <h1 class="gallery-title">Our Memories ❤️</h1>
+
+    <p class="gallery-subtitle">
+        Every picture holds a piece of my heart...
+    </p>
+
+    <div class="gallery-grid">
+
+        <div class="gallery-item">
+            <img src="assets/images/img1.jpg" alt="">
+            <p>First Memory 💖</p>
+        </div>
+
+        <div class="gallery-item">
+            <img src="assets/images/img2.jpg" alt="">
+            <p>My Favorite Person ❤️</p>
+        </div>
+
+        <div class="gallery-item">
+            <img src="assets/images/img3.jpg" alt="">
+            <p>Distance but Love 🌍</p>
+        </div>
+
+        <div class="gallery-item">
+            <img src="assets/images/img4.jpg" alt="">
+            <p>Forever You 💍</p>
+        </div>
+
+    </div>
+
+    <a href="ending.html" class="next-btn" id="continueBtn">
+        Final Page ❤️
+    </a>
+
+</section>
+
+<audio id="bgMusic" loop preload="auto">
+    <source src="assets/love.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Memories ❤️</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Floating Music Button Layout for consistent page views */
+        #musicBtn {
+            position: fixed !important;
+            top: 20px !important;
+            left: 20px !important;
+            z-index: 1000 !important;
+            background: rgba(255, 255, 255, 0.15) !important;
+            border: 1px solid rgba(255, 255, 255, 0.25) !important;
+            backdrop-filter: blur(8px) !important;
+            -webkit-backdrop-filter: blur(8px) !important;
+            padding: 10px 20px !important;
+            border-radius: 30px !important;
+            color: white !important;
+            font-family: 'Poppins', sans-serif !important;
+            font-size: 14px !important;
+            font-weight: 500 !important;
+            width: auto !important;
+            height: auto !important;
+            max-width: 180px !important;
+            cursor: pointer !important;
+            transition: all 0.3s ease !important;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2) !important;
+        }
+        
+        #musicBtn:hover {
+            background: #ff4f81 !important;
+            border-color: #ff4f81 !important;
+            box-shadow: 0 4px 15px rgba(255, 79, 129, 0.4) !important;
+        }
+
+        /* 👑 MAGIC CODE: CHOBI PROPER CONFIGURATION */
+        .gallery-item img {
+            width: 100% !important;
+            height: auto !important; /* Fixed height bad diye auto kora holo */
+            max-height: 280px !important; /* Lamba chobi control-e thakbe */
+            object-fit: contain !important; /* Chobir mukh ba gari kichui katbe na, ashol ratio thakbe */
+            border-radius: 15px !important;
+            display: block !important;
+            margin: 0 auto !important;
+        }
+
+        .gallery-item {
+            background: rgba(255, 255, 255, 0.05) !important; /* Chobir pashe shundor background grid paddings */
+            padding: 15px !important;
+            border-radius: 20px !important;
+            box-sizing: border-box !important;
+        }
+    </style>
+</head>
+
+<body class="gallery-page">
+
+<div class="background">
+    <div class="stars"></div>
+    <div class="shooting-stars"></div>
+    <div class="moon"></div>
+    <div class="overlay"></div>
+</div>
+
+<button id="musicBtn">🎵 Play Music</button>
+
+<section class="gallery-section">
+
+    <span class="chapter">Chapter 7 of 8</span>
+
+    <h1 class="gallery-title">Our Memories ❤️</h1>
+
+    <p class="gallery-subtitle">
+        Every picture holds a piece of my heart...
+    </p>
+
+    <div class="gallery-grid">
+
+        <div class="gallery-item">
+            <img src="assets/img1.png" alt="First Memory">
+            <p>First Memory 💖</p>
+        </div>
+
+        <div class="gallery-item">
+            <img src="assets/img2.png" alt="My Favorite Person">
+            <p>My Favorite Person ❤️</p>
+        </div>
+
+        <div class="gallery-item">
+            <img src="assets/img3.png" alt="Distance but Love">
+            <p>Distance but Love 🌍</p>
+        </div>
+
+        <div class="gallery-item">
+            <img src="assets/img4.png" alt="Forever You">
+            <p>Forever You 💍</p>
+        </div>
+
+    </div>
+
+    <a href="ending.html" class="next-btn" id="continueBtn">
+        Final Page ❤️
+    </a>
+
+</section>
+
+<audio id="bgMusic" loop preload="auto">
+    <source src="assets/love.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
